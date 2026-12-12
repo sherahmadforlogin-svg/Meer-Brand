@@ -1,0 +1,257 @@
+@import "tailwindcss";
+
+:root {
+  --meer-espresso: #4A2010;
+  --meer-espresso-mid: #612C17;
+  --meer-espresso-deep: #341408;
+  --meer-gold: #C89F38;
+  --meer-gold-soft: #EAD08B;
+  --meer-emerald: #007E62;
+  --meer-wa: #128C7E;
+  --meer-ivory: #FAF7F2;
+  --meer-stone: #F2ECE4;
+  --meer-ink: #241914;
+  --meer-muted: #6C5D55;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--meer-ivory);
+    color: var(--meer-ink);
+    font-family: 'Jameel Noori Nastaleeq', 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html[lang="ur"] *:not([type="password"]) {
+    letter-spacing: normal;
+  }
+
+  html[lang="en"],
+  html[lang="en"] body {
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--meer-gold);
+    outline-offset: 2px;
+  }
+}
+
+.font-serif-monogram {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.subtle-canvas-bg {
+  background-image:
+    radial-gradient(circle at 88% 4%, rgba(200, 159, 56, 0.09), transparent 36%),
+    radial-gradient(circle at 8% 24%, rgba(74, 32, 16, 0.045), transparent 32%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Luxury Two-Stage Splash Screen Animations */
+@keyframes msLogoPop {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes msLogoLift {
+  to {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow:
+      inset 0 0 0 3px rgba(74, 32, 16, 0.78),
+      inset 0 0 0 4px rgba(212, 175, 55, 0.55),
+      0 20px 44px rgba(0, 0, 0, 0.42);
+  }
+}
+@keyframes msHaloGlow {
+  to {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+@keyframes msShimmer {
+  to {
+    left: 165%;
+  }
+}
+@keyframes msStripeIn {
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes msBgSolid {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes msLineExpand {
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+@keyframes msFadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ms-stripe {
+  flex: 1;
+  width: 155%;
+  margin: -2px -27%;
+  background: linear-gradient(135deg, #5c2914 0%, #7d391d 100%);
+  transform: scaleX(0);
+  transform-origin: left center;
+  animation: msStripeIn 0.68s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+.ms-stripe:nth-child(1) { animation-delay: 0.12s; }
+.ms-stripe:nth-child(2) { animation-delay: 0.18s; transform-origin: right center; }
+.ms-stripe:nth-child(3) { animation-delay: 0.15s; }
+.ms-stripe:nth-child(4) { animation-delay: 0.21s; transform-origin: right center; }
+.ms-stripe:nth-child(5) { animation-delay: 0.16s; }
+
+.ms-bg-fill {
+  background:
+    radial-gradient(circle at 50% 36%, rgba(212, 175, 55, 0.16) 0%, transparent 48%),
+    radial-gradient(circle at 50% 40%, #7b371b 0%, #572511 58%, #3c180a 100%);
+  opacity: 0;
+  animation: msBgSolid 0.28s ease 0.48s forwards;
+}
+
+.ms-logo-halo {
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.38) 0%, transparent 70%);
+  opacity: 0;
+  transform: scale(0.8);
+  animation: msHaloGlow 0.9s ease 1.1s forwards;
+}
+
+.ms-logo-box {
+  background:
+    radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.14), transparent 62%),
+    repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.06) 0 1px, transparent 1px 10px),
+    repeating-linear-gradient(-45deg, rgba(212, 175, 55, 0.06) 0 1px, transparent 1px 10px),
+    linear-gradient(145deg, #6b3119, #471d0c);
+  border: 2px solid rgba(212, 175, 55, 0.85);
+  box-shadow:
+    inset 0 0 0 3px rgba(96, 44, 22, 0.75),
+    inset 0 0 0 4px rgba(212, 175, 55, 0.35),
+    0 14px 36px rgba(0, 0, 0, 0.28);
+  transform: scale(0.86);
+  opacity: 0;
+  animation:
+    msLogoPop 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards,
+    msLogoLift 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.05s forwards;
+}
+
+.ms-logo-box::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -120%;
+  width: 65%;
+  height: 200%;
+  background: linear-gradient(90deg, transparent, rgba(255, 240, 190, 0.32), transparent);
+  transform: rotate(25deg);
+  animation: msShimmer 1.1s ease 1.45s forwards;
+}
+
+.ms-title {
+  opacity: 0;
+  transform: translateY(12px);
+  animation: msFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.58s forwards;
+}
+.ms-subtitle {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: msFadeUp 0.4s cubic-bezier(0.22, 1, 0.36, 1) 0.72s forwards;
+}
+.ms-gold-divider {
+  transform: scaleX(0);
+  opacity: 0;
+  animation: msLineExpand 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.85s forwards;
+}
+.ms-owner-line {
+  opacity: 0;
+  transform: translateY(8px);
+  animation: msFadeUp 0.38s ease 0.95s forwards;
+}
+.ms-dev-line {
+  opacity: 0;
+  transform: translateY(8px);
+  animation: msFadeUp 0.38s ease 1.05s forwards;
+}
+.ms-skip-hint {
+  opacity: 0;
+  animation: msFadeUp 0.35s ease 0.65s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ms-stripe,
+  .ms-bg-fill,
+  .ms-logo-halo,
+  .ms-logo-box,
+  .ms-logo-box::after,
+  .ms-title,
+  .ms-subtitle,
+  .ms-gold-divider,
+  .ms-owner-line,
+  .ms-dev-line,
+  .ms-skip-hint {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #ob-slip-paper,
+  #ob-slip-paper * {
+    visibility: visible !important;
+  }
+  #ob-slip-overlay {
+    position: fixed !important;
+    inset: 0 !important;
+    background: #fff !important;
+    padding: 0 !important;
+  }
+  #ob-slip-paper {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    border: 2px dashed #4A2010 !important;
+    background: #fff !important;
+  }
+}

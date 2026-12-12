@@ -1,0 +1,6 @@
+{
+  "name": "Meer Brand - کڑھائی کی دنیا",
+  "description": "Meer Brand Balochi machine and hand embroidery catalog, offline order book, karigar ledger, and customer assistant by Nasrullah Baloch, Quetta.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

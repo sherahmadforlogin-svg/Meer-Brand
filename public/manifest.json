@@ -1,0 +1,19 @@
+{
+  "name": "میر برانڈ — کڑھائی کی دنیا",
+  "short_name": "Meer Brand",
+  "description": "نصراللہ بلوچ — مشینی و دستی کڑھائی کی دنیا، کوئٹہ بلوچستان۔ آف لائن کیٹلاگ، آرڈر بک اور کاریگر کھاتہ۔",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#4A2010",
+  "dir": "rtl",
+  "lang": "ur",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
